@@ -4,18 +4,20 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #f0f4f8;
+    background: linear-gradient(135deg, #e0eafc, #cfdef3);
     margin: 0;
     padding: 20px;
     color: #263445;
+    min-height: 100vh;
 }
 
 h1 {
-    background: #123b68;
+    background: linear-gradient(135deg, #123b68, #2563a6);
     color: white;
-    padding: 22px;
+    padding: 25px;
     text-align: center;
-    border-radius: 10px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #00000020;
 }
 
 h2 {
@@ -25,34 +27,54 @@ h2 {
 
 form {
     background: white;
-    padding: 20px;
-    border-radius: 10px;
+    padding: 25px;
+    border-radius: 15px;
     max-width: 500px;
-    box-shadow: 0 3px 12px #00000015;
+    margin: 20px auto;
+    box-shadow: 0 5px 20px #00000015;
 }
 
 label {
     display: block;
-    margin-top: 12px;
+    margin-top: 15px;
     font-weight: bold;
+    color: #123b68;
 }
 
 input {
     width: 100%;
-    padding: 12px;
-    margin-top: 6px;
-    border: 1px solid #bbb;
-    border-radius: 6px;
+    padding: 14px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #2563a6;
+    box-shadow: 0 0 5px #2563a650;
 }
 
 button {
     background: #087f5b;
     color: white;
     border: none;
-    padding: 12px 20px;
+    padding: 14px 20px;
     margin-top: 18px;
-    border-radius: 6px;
+    border-radius: 8px;
     font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #056647;
+}
+
+button:active {
+    transform: scale(0.98);
 }
 
 table {
@@ -60,6 +82,7 @@ table {
     border-collapse: collapse;
     background: white;
     margin-top: 15px;
+    box-shadow: 0 3px 12px #00000015;
 }
 
 th, td {
@@ -73,6 +96,20 @@ th {
     color: white;
 }
 
+tr:nth-child(even) {
+    background: #f0f4f8;
+}
+
+a {
+    color: #123b68;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
 @media (max-width: 600px) {
     body {
         padding: 12px;
@@ -80,5 +117,19 @@ th {
 
     h1 {
         font-size: 22px;
+        padding: 18px;
+    }
+
+    form {
+        padding: 18px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    th, td {
+        padding: 8px;
+        font-size: 14px;
     }
 }
